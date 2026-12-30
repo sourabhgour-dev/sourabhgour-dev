@@ -12,6 +12,7 @@ I'm learning to build full-stack web applications with the MERN stack, and I pra
 
 | Project | What it does | Built with | Links |
 | --- | --- | --- | --- |
+| **Productivity Dashboard** | Personal dashboard with live clock, weather API, to-do list, daily planner, Pomodoro timer and goals, persisted in localStorage | HTML, CSS, Vanilla JavaScript | [Live](https://sourabhgour-dev.github.io/productivity-dashboard/) · [Code](https://github.com/sourabhgour-dev/productivity-dashboard) |
 | **Web Threat Detector** | Chrome extension that checks websites for phishing, XSS and clickjacking risks and shows a SAFE / SUSPICIOUS / DANGEROUS risk score. My college minor project. | JavaScript, Chrome Extension APIs | [Code](https://github.com/sourabhgour-dev/web-threat-detector) |
 | **LeetCode Solutions** | My DSA practice in Java — solutions auto-synced from LeetCode with LeetSync. | Java | [Code](https://github.com/sourabhgour-dev/Leetcode) |
 
