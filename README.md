@@ -4,6 +4,8 @@
 
 I'm learning to build full-stack web applications with the MERN stack, and I practise Data Structures & Algorithms in Java every day. Open to Software Development, MERN and Full-Stack internships.
 
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Sourabh_gour007/)
+
 ---
 
 ## Featured Projects
@@ -33,9 +35,11 @@ I'm learning to build full-stack web applications with the MERN stack, and I pra
 
 ## Problem Solving
 
-250+ problems solved on LeetCode, in Java.
+Approaching 350 problems solved on [LeetCode](https://leetcode.com/u/Sourabh_gour007/), in Java — with 50, 100 and 200 Days badges in 2026.
 
-Currently practising: Arrays · Strings · Hashing · Two Pointers · Sliding Window · Binary Search
+Comfortable with: Arrays · Hash Table · Strings · Two Pointers · Trees · Dynamic Programming
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/Sourabh_gour007?theme=dark&font=baloo&ext=activity)
 
 ---
 
