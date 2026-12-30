@@ -36,7 +36,7 @@ I'm learning to build full-stack web applications with the MERN stack, and I pra
 
 ## Problem Solving
 
-Approaching 350 problems solved on [LeetCode](https://leetcode.com/u/Sourabh_gour007/), in Java — with 50, 100 and 200 Days badges in 2026.
+300+ problems solved on [LeetCode](https://leetcode.com/u/Sourabh_gour007/), in Java — with 50, 100 and 200 Days badges in 2026.
 
 Comfortable with: Arrays · Hash Table · Strings · Two Pointers · Trees · Dynamic Programming
 
